@@ -19,7 +19,7 @@ e.account = Vindicia::Account.new
 e.account.merchant_account_id = "asdf2"
 
 auto_bill_service = Vindicia::AutoBillService.new
-result = auto_bill_service.fetch_by_email('', 'cmodien@gmail.com')
+result = auto_bill_service.fetch_by_email('', '188043+clintmod@users.noreply.github.com')
 
 log.info "result = #{result}"
 #pp result
