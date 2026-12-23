@@ -5,8 +5,8 @@ $LOAD_PATH.unshift(lib) unless $LOAD_PATH.include?(lib)
 Gem::Specification.new do |spec|
   spec.name          = "vindicia-api"
   spec.version       = "1.0.0"
-  spec.authors       = ["Clint Modien"]
-  spec.email         = ["cmodien@gmail.com"]
+  spec.authors       = ["clintmod"]
+  spec.email         = ["188043+clintmod@users.noreply.github.com"]
 
   spec.summary       = %q{Vindicia API}
   spec.description   = %q{Vindicia API}
